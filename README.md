@@ -1,6 +1,20 @@
-# 外星仔全自动助手 (`alien-auto-helper`)
+<div align="center">
+  <img src="docs/icon.png" width="96" height="96" alt="外星仔全自动助手图标" />
+  <h1>外星仔全自动助手</h1>
+  <p><strong>alien-auto-helper</strong> · 基于纯 Python ADB 长连接与 Chromium 工作台的无人值守桌面助手</p>
+  <p>
+    <img src="https://img.shields.io/badge/Version-v2.0.0-5b67e8?style=flat-square" alt="Version v2.0.0" />
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078d4?style=flat-square" alt="Windows 10/11" />
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3ddc97?style=flat-square" alt="Python 3.10+" />
+    <img src="https://img.shields.io/badge/License-MIT-9aa5ff?style=flat-square" alt="MIT License" />
+  </p>
+</div>
 
 基于纯 Python `127.0.0.1:5037` ADB 长连接协议从零重构的独立 Windows 桌面客户端与系统托盘无人值守助手，用于自动完成手机/平板上外星仔加速器的三阶段（阶段一 → 阶段二 → 加油包）每日领时长任务。
+
+<div align="center">
+  <img src="docs/ui-preview.png" width="880" alt="外星仔全自动助手 桌面工作台界面" />
+</div>
 
 > 致敬与参考说明：本仓库最初针对 Android 激励视频“以 `mCurrentFocus` 焦点探针代替广告内假关闭按钮识别、按发奖下限秒数退出”的实践方案参考自原作者开源仓库 [kijids/waixingzai-auto-claim](https://github.com/kijids/waixingzai-auto-claim)（MIT License）。在此基础上，本项目 `v2.0.0` 已完全独立重写为基于 `5037` SmartSocket + 硬件档案 + 本地账本 + Chromium 工作台的绿色单程序版本。
 
@@ -92,6 +106,7 @@ Web 版由 Chromium 自行处理缩放（CSS 像素 × DPR），但仍需 `enabl
 - [src/alien_helper/tray.py](src/alien_helper/tray.py) / [src/alien_helper/web_desktop.py](src/alien_helper/web_desktop.py)：系统托盘、单实例互斥与 Chromium `--app` 桌面外壳
 - [src/alien_helper/web_host.py](src/alien_helper/web_host.py) / [src/alien_helper/webserve.py](src/alien_helper/webserve.py) / [src/alien_helper/webui/](src/alien_helper/webui/)：Web 工作台状态宿主、本地 HTTP 接口与静态资源
 - [src/alien_helper/app.py](src/alien_helper/app.py) / [src/alien_helper/dpi.py](src/alien_helper/dpi.py) / [src/alien_helper/ui_widgets.py](src/alien_helper/ui_widgets.py)：旧 Tk 回退控制台与高 DPI 适配组件
+- [docs/icon.png](docs/icon.png) / [docs/ui-preview.png](docs/ui-preview.png)：项目展示图标与主界面预览图
 - [USAGE.md](USAGE.md) / [CHANGELOG.md](CHANGELOG.md) / [tools/build_exe.py](tools/build_exe.py) / [LICENSE](LICENSE)：使用说明、版本更新日志、PyInstaller 打包脚本与 MIT 开源许可
 
-> 原作致谢：早期激励视频焦点探测与奖励下限等待思路参考了 [kijids/waixingzai-auto-claim](https://github.com/kijids/waixingzai-auto-claim)（MIT License），本仓库 `v2.0.0` 全套通讯引擎、硬件档案账本、Chromium `--app` 外壳与动态壁纸工作台均基于此独立重构完成。
+> 原作致谢：早期激励视频焦点探测与奖励下限等待思路参考了 [kijids/waixingzai-auto-claim](https://github.com/kijids/waixingzai-auto-claim)（MIT License），本仓库 `v2.0.0` 全套通讯引擎、硬件档案账本、Chromium `--app` 外壳与动态壁纸适配均基于此独立重构完成。
