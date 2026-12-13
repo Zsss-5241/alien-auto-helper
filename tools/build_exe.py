@@ -163,7 +163,7 @@ def main() -> int:
         return 1
 
     os.makedirs(release_dir, exist_ok=True)
-    zip_path = os.path.join(release_dir, f"{APP_NAME}-v2.0.0-win64.zip")
+    zip_path = os.path.join(release_dir, "waixingzai-auto-helper-v2.0.0-win64.zip")
     if os.path.exists(zip_path):
         os.remove(zip_path)
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
