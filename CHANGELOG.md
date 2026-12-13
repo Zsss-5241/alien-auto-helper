@@ -7,7 +7,7 @@
 ## v2.0.0（2026-12-13）
 
 ### 独立绿色版打包与发布体验
-- 使用 PyInstaller 打包为独立绿色程序目录与压缩包 `外星仔全自动助手-v2.0.0-win64.zip`（内置 ADB 与 WinRT OCR 运行时，解压即双击 `外星仔全自动助手.exe` 运行，无需手动安装 Python 或一堆 `.bat` 脚本）。
+- 使用 PyInstaller 打包为独立绿色程序目录与压缩包 `waixingzai-auto-helper-v2.0.0-win64.zip`（内置 ADB 与 WinRT OCR 运行时，解压即双击 `外星仔全自动助手.exe` 运行，无需手动安装 Python 或一堆 `.bat` 脚本）。
 - 随机附带 [使用说明.md](USAGE.md) 与 [更新日志.md](CHANGELOG.md)，支持开机自启（写入注册表 `Run` 并带 `--autorun` 静默托盘运行，不会因重装或目录移动丢失记录）。
 
 ### 核心自动化与通信架构

@@ -2,11 +2,11 @@
 
 基于纯 Python `127.0.0.1:5037` ADB 长连接协议从零重构的独立 Windows 桌面客户端与系统托盘无人值守助手，用于自动完成手机/平板上外星仔加速器的三阶段（阶段一 → 阶段二 → 加油包）每日领时长任务。
 
-> 致敬与参考说明：本仓库最初针对 Android 激励视频“以 `mCurrentFocus` 焦点探针代替广告内假关闭按钮识别、按发奖下限秒数退出”的实践方案参考自原作者开源仓库 [kijids/waixingzai-auto-claim](https://github.com/kijids/waixingzai-auto-claim)（MIT License）。在此基础上，本项目 `v2.0.0` 已完全独立重写为基于 `5037` SmartSocket + 硬件档案 + 本地账本 + Chromium 液态玻璃工作台的绿色单程序版本。
+> 致敬与参考说明：本仓库最初针对 Android 激励视频“以 `mCurrentFocus` 焦点探针代替广告内假关闭按钮识别、按发奖下限秒数退出”的实践方案参考自原作者开源仓库 [kijids/waixingzai-auto-claim](https://github.com/kijids/waixingzai-auto-claim)（MIT License）。在此基础上，本项目 `v2.0.0` 已完全独立重写为基于 `5037` SmartSocket + 硬件档案 + 本地账本 + Chromium 工作台的绿色单程序版本。
 
 ## 快速上手（推荐下载 Release 绿色版）
 
-1. 在本仓库右侧 **Releases** 下载最新版 `外星仔全自动助手-v2.0.0-win64.zip`。
+1. 在本仓库右侧 **Releases** 下载最新版 `waixingzai-auto-helper-v2.0.0-win64.zip`。
 2. 解压到任意文件夹，直接双击 **`外星仔全自动助手.exe`**（首次如遇 SmartScreen 拦截，选“更多信息 → 仍要运行”或右键属性勾选解除锁定）。
 3. 手机/平板开启 **「开发者选项 → USB 调试」**（如需自动亮屏解锁，锁屏方式需设为“无”或“仅滑动”），连接后点击开始即可。详见附带 [使用说明.md](USAGE.md) 与 [更新日志.md](CHANGELOG.md)。
 
