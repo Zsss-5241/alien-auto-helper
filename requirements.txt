@@ -1,0 +1,8 @@
+winrt-Windows.Media.Ocr>=4.0
+winrt-Windows.Graphics.Imaging>=4.0
+winrt-Windows.Storage.Streams>=4.0
+winrt-Windows.Globalization>=4.0
+typing-extensions>=4.12
+pystray>=0.19.5
+Pillow>=12.0
+pyinstaller>=6.10

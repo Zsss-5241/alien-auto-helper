@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+release/
+runtime/
+*.spec
+_error.txt
+_shot*.png
+.pytest_cache/
