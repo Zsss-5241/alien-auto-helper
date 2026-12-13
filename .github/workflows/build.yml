@@ -1,0 +1,43 @@
+name: Build EXE
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Download Android platform-tools
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path runtime/adb | Out-Null
+          Invoke-WebRequest -Uri "https://dl.google.com/android/repository/platform-tools-latest-windows.zip" -OutFile "platform-tools.zip"
+          Expand-Archive -Path "platform-tools.zip" -DestinationPath "pt_tmp" -Force
+          Copy-Item "pt_tmp/platform-tools/adb.exe", "pt_tmp/platform-tools/AdbWinApi.dll", "pt_tmp/platform-tools/AdbWinUsbApi.dll" "runtime/adb/" -Force
+          Remove-Item "platform-tools.zip", "pt_tmp" -Recurse -Force
+      - name: Build and verify EXE
+        shell: pwsh
+        run: python tools/build_exe.py
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: alien-auto-helper-win64
+          path: release/*.zip
+      - name: Publish Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release/*.zip
